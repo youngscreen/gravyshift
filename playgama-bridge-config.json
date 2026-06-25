@@ -1,0 +1,23 @@
+{
+  "general": {
+    "sendAnalyticsEvents": false,
+    "showFullLoadingLogo": false
+  },
+  "device": {
+    "useBuiltInOrientationPopup": true,
+    "supportedOrientations": [
+      "landscape",
+      "portrait"
+    ]
+  },
+  "advertisement": {
+    "preloadOnStart": true,
+    "minimumDelayBetweenInterstitial": 60
+  },
+  "leaderboards": [
+    {
+      "id": "global_score",
+      "isMain": true
+    }
+  ]
+}
